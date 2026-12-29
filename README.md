@@ -43,6 +43,8 @@ More complex
 
     python -m manage runserver
 
+    do not forget to `source .venv/bin/activate` before starting the server!
+
 ## Windows
 
 ### Set your environment variables
