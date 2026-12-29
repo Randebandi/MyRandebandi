@@ -187,23 +187,11 @@ MEDIA_ROOT = 'media'
 """
 CRISPY_TEMPLATE_PACK = 'bootstrap4'
 
-VOCABULARY = {
-    'member': 'Mitglied',
-    'member_pl' : 'Mitglieder',
-    'assignment' : 'Arbeitseinsatz',
-    'assignment_pl' : 'Arbeitseinsätze',
-    'share' : 'Anteilschein',
-    'share_pl' : 'Anteilscheine',
-    'subscription' : 'Ernteanteil',
-    'subscription_pl' : 'Ernteanteile',
-    'co_member' : 'Rande-Gspändli',
-    'co_member_pl' : 'Rande-Gspändlis',
-    'price' : 'Betriebsbeitrag',
-    'member_type' : 'Mitglied',
-    'member_type_pl' : 'Mitglieder',
-    'depot' : 'Depot',
-    'depot_pl' : 'Depots',
-}
+VOCABULARY = defaults.german(
+    subscription=("Ernteanteil", "Ernteanteile", "m"),
+    co_member=("Rande-Gspändli", "Rande-Gspändlis", "n"),
+)
+
 ORGANISATION_NAME = "Randebandi"
 ORGANISATION_NAME_CONFIG = {"type" : "",
     "gender" : "F"}
