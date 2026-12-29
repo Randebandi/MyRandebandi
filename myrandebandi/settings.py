@@ -188,7 +188,7 @@ MEDIA_ROOT = 'media'
 CRISPY_TEMPLATE_PACK = 'bootstrap4'
 
 VOCABULARY = defaults.german(
-    subscription=("Ernteanteil", "Ernteanteile", "f"),
+    subscription=("Ernteanteil", "Ernteanteile", "m"),
     co_member=("Rande-Gspändli", "Rande-Gspändlis", "n"),
 )
 
